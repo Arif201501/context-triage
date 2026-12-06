@@ -1,8 +1,6 @@
-# Devpost submission draft — Codegeist 2026: Context Triage
+# Devpost submission — Codegeist 2026: Context Triage
 
-> Status: DRAFT. Fill in the installation link + video URL after the
-> browser steps in README.md. Do not submit before the app is deployed and
-> tested on the developer site.
+> Status: **SUBMITTED 27 Nov 2026 09:11 AM EST (21:11 WIB).** Public page: https://devpost.com/software/context-triage — Submission ID 1322536, by Blow X outsiders (blowxoutsiders). Bonus prize: Best Agents — Rovo/Assignable agents (form allows only ONE; MCP module still implemented and described). Elevator pitch condensed to 200 chars (full short description is the first paragraph of the About field). Jira panel verified working on TT-1 (score 60/100 "Almost ready", all five components, handoff draft). Submission can still be edited until the deadline 23 Dec 2026 03:00 WIB.
 
 ## Project name
 
@@ -81,7 +79,7 @@ explained.
 
 - Built on **Atlassian Forge** (`manifest.yml`, runtime `nodejs24.x`) and
   integrated with **Jira** via the Jira Cloud REST API
-  (`@forge/api`, scopes `read:jira-work`, `read:jira-user`, `search:jira`).
+  (`@forge/api`, scopes `read:jira-work`, `read:jira-user`).
 - Includes a **`rovo:agent`** module (Triage Assistant) with three reusable
   **`action`** modules, qualifying for **Best Agents — Rovo/Assignable
   agents**.
@@ -115,7 +113,7 @@ explained.
 - **Installation / Jira site (app installed here, dev env, v2.0.0, status Up-to-date):** https://context-triage-dev.atlassian.net/
 - **Developer console overview (app id `ari:cloud:ecosystem::app/c56add27-5527-4f0b-882a-01b86c199e1a`):** https://developer.atlassian.com/console/myapps/c56add27-5527-4f0b-882a-01b86c199e1a/overview
 - **Installations in the console:** https://developer.atlassian.com/console/myapps/c56add27-5527-4f0b-882a-01b86c199e1a/monitoring/installations
-- **Demo video (<5 min, YouTube):** _TODO — upload `demo-video/context-triage-demo.mp4` (57 detik, 1920×1080, sudah ada di disk) ke YouTube, lalu isi URL-nya di sini_
+- **Demo video (<5 min, YouTube):** https://youtu.be/9EUdSCytyZg (57 detik, 1920×1080, Public di channel KlipLiar, diunggah 27 Nov 2026)
 - **Source code:** https://github.com/Arif201501/context-triage
 
-> Catatan: Forge tidak punya URL instalasi publik terpisah — aplikasi muncul di dalam Jira (panel issue + agen Rovo). Kalau Devpost meminta "installation link", pakai URL situs Jira di atas; link "share app" dari developer console (https://developer.atlassian.com/platform/forge/distribute-your-apps/#start-sharing-your-app) masih harus dibuat lewat browser bila diperlukan. Verifikasi visual panel di Jira juga masih butuh langkah browser.
+> Catatan: **installation link Forge untuk juri BELUM ADA** — ini celah terbesar submission (Stage 1 pass/fail). Link dibuat lewat Developer Console → Distribution → Sharing (bukan "within organization"), butuh sesi browser + login Atlassian, lalu ditempel di field installation link Devpost. URL situs Jira di atas BUKAN installation link; juri tidak bisa menginstal app dari URL itu. Instruksi: https://developer.atlassian.com/platform/forge/distribute-your-apps/#start-sharing-your-app — dan karena app baru di-deploy ke environment development, flow Distribution mensyaratkan production deploy dulu (`forge deploy -e production`).

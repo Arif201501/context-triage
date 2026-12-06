@@ -6,13 +6,18 @@ Bonus prizes targeted: **Best Agents — Rovo/Assignable agents** and
 **Best app with Atlassian MCP**.
 
 - **Deadline:** 22 Dec 2026, 12:00 PT = **23 Dec 2026, 03:00 WIB**
-- **Status (27 Nov 2026, review):** app code complete, tests 16/16,
+- **Status (6 Des 2026):** app code complete, tests 16/16,
   **deployed + installed 24 Nov 2026** (Forge v2.0.0, development,
   status Up-to-date on https://context-triage-dev.atlassian.net/).
-  Still open: upload demo video to YouTube + fill its URL in
-  SUBMISSION.md, create the public "share app" installation link,
-  visual check of the panel/Rovo agent in a browser, Devpost Join +
-  submit. ~26 days left.
+  **SUBMITTED 27 Nov 2026 21:11 WIB** — https://devpost.com/software/context-triage
+  (Submission ID 1322536). Demo video 57 detik Public di YouTube
+  (https://youtu.be/9EUdSCytyZg, channel KlipLiar). Panel Jira terverifikasi
+  di issue TT-1 (Handoff Readiness 60/100 "Almost ready", semua 5 komponen
+  + handoff draft); Rovo agent terverifikasi di site demo kedua.
+  **Masih terbuka — satu-satunya penghambat Stage 1: installation link
+  untuk juri belum dibuat** (butuh Developer Console → Distribution →
+  Sharing, lewat browser). Submission bisa diedit sampai 23 Des 2026
+  03:00 WIB.
 - **Cost:** $0. No Forge LLM, no paid API anywhere. AI features use Rovo
   (free, included in the Forge/Rovo platform).
 
@@ -71,7 +76,7 @@ codegeist-2026/
 └── .gitignore
 ```
 
-## What is verified (23 Nov 2026, this machine, no login)
+## What is verified (6 Des 2026 — re-checked)
 
 - [x] Forge CLI 16.0.0 installed (`npm install -g @forge/cli`).
 - [x] `npm install` resolves cleanly — @forge/api 8.5.1, @forge/react
@@ -103,9 +108,12 @@ codegeist-2026/
       installed on https://context-triage-dev.atlassian.net/, status
       Up-to-date. Two manifest fixes on the way: invalid scope
       `search:jira` removed, one action description shortened <255 chars.
-- [ ] **NOT yet verified (needs browser/login):** panel rendering in a
-      real issue, Rovo agent answers, MCP tools in Rovo Studio,
-      public "share app" installation link. See next section.
+- **NOT yet verified (needs browser/login):** public "share app"
+  installation link — the only remaining Stage 1 blocker. See next section.
+- Panel rendering in a real issue, Rovo agent answers, MCP tools in Rovo
+  Studio — **VERIFIED 24–27 Nov 2026** (10 screenshots in `demo-assets/`,
+  panel on TT-1 + Rovo on the enterprise demo site; see
+  `demo-video-script.md` and `forge-deploy-report-2026-11-24.md`).
 
 ## Steps that need a browser (for parent — DO NOT skip)
 
