@@ -14,10 +14,10 @@ Bonus prizes targeted: **Best Agents — Rovo/Assignable agents** and
   (https://youtu.be/9EUdSCytyZg, channel KlipLiar). Panel Jira terverifikasi
   di issue TT-1 (Handoff Readiness 60/100 "Almost ready", semua 5 komponen
   + handoff draft); Rovo agent terverifikasi di site demo kedua.
-  **Masih terbuka — satu-satunya penghambat Stage 1: installation link
-  untuk juri belum dibuat** (butuh Developer Console → Distribution →
-  Sharing, lewat browser). Submission bisa diedit sampai 23 Des 2026
-  03:00 WIB.
+  **Installation link untuk juri sudah ada dan terverifikasi di Devpost**
+  (deploy production v2.0.0, link instalasi publik terverifikasi 6 Des 2026;
+  redirect pendeknya ada di `install.html` repo ini). Submission bisa diedit
+  sampai 23 Des 2026 03:00 WIB.
 - **Cost:** $0. No Forge LLM, no paid API anywhere. AI features use Rovo
   (free, included in the Forge/Rovo platform).
 
@@ -108,8 +108,9 @@ codegeist-2026/
       installed on https://context-triage-dev.atlassian.net/, status
       Up-to-date. Two manifest fixes on the way: invalid scope
       `search:jira` removed, one action description shortened <255 chars.
-- **NOT yet verified (needs browser/login):** public "share app"
-  installation link — the only remaining Stage 1 blocker. See next section.
+- **Installation link for judges — DONE and verified on Devpost**
+  (production deploy v2.0.0, public install link verified 6 Dec 2026;
+  short redirect in `install.html`).
 - Panel rendering in a real issue, Rovo agent answers, MCP tools in Rovo
   Studio — **VERIFIED 24–27 Nov 2026** (10 screenshots in `demo-assets/`,
   panel on TT-1 + Rovo on the enterprise demo site; see
